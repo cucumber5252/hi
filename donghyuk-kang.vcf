@@ -4,6 +4,8 @@ N:Kang;Donghyuk;;;
 FN:Donghyuk Kang
 TITLE:Product Builder
 EMAIL;TYPE=INTERNET:kdhyeok52@gmail.com
-URL;TYPE=LinkedIn:https://www.linkedin.com/in/donghyeok-kang-3b7926290
-URL;TYPE=GitHub:https://github.com/cucumber5252
+item1.URL:https://www.linkedin.com/in/donghyeok-kang-3b7926290
+item1.X-ABLabel:LinkedIn
+item2.URL:https://github.com/cucumber5252
+item2.X-ABLabel:GitHub
 END:VCARD
